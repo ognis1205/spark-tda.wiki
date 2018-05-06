@@ -1,7 +1,7 @@
 # The Mapper algorithm
 
 The Mapper algorithm is a method for topological data analysis invented by Gurjeet Singh, Facundo Mémoli and
-Gunnar Carlsson. See the Reference [1](#references) for the publication. While the Mapper algorithm alone does not
+Gunnar Carlsson. See the Reference [[R1]](#references) for the publication. While the Mapper algorithm alone does not
 constitute a complete data analysis tool itself, it is the key part of a processing chain with (minimally) filter
 functions, the Mapper algorithm itself and visualization of the results.
 
