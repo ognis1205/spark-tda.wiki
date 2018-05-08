@@ -1,9 +1,27 @@
 # The Mapper algorithm
 
-The Mapper algorithm is a method for topological data analysis invented by Gurjeet Singh, Facundo Mémoli and
+The Mapper algorithm is a method for topological data analysis invented by Gurjeet Singh, Facundo Memoli and
 Gunnar Carlsson. See the Reference [[R1]](#references) for the publication. While the Mapper algorithm alone does not
 constitute a complete data analysis tool itself, it is the key part of a processing chain with (minimally) filter
 functions, the Mapper algorithm itself and visualization of the results.
+
+Informally, the Mapper algorithm works by performing a local clustering guided by a projection function.
+The steps are as follows:
+
+1. **Project** a dataset.
+2. **Cover** this projection with overlapping intervals/hypercubes.
+
+![](./img/mapper/mapper1.png)
+
+3. **Cluster** the points inside an interval
+4. **Graphization**. The clusters become nodes in a graph. Due to the overlap, a single point can appear in multiple
+   nodes. When there is such a member intersection, draw an edge between these nodes.
+
+![](./img/mapper/mapper2.png)
+
+# Implementation details of SparkTDA Mapper
+
+# How to use SparkTDA Mapper
 
 # References
 
