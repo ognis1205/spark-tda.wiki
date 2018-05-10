@@ -2,3 +2,7 @@
 
 - [ ] Consider estimating buffer size of VP-Tree search for each intervals.
 - [ ] Consider implementing distributed hierarchical clustering.
+
+# TODO
+
+- [ ] Add this link to the references: https://arxiv.org/abs/1411.0613
